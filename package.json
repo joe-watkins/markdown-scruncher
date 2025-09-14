@@ -1,0 +1,27 @@
+{
+  "name": "markdown-scruncher",
+  "version": "1.0.0",
+  "description": "A local macOS application that recursively combines markdown files into a single document",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "scrunch": "node src/index.js"
+  },
+  "keywords": [
+    "markdown",
+    "combine",
+    "merge",
+    "documentation",
+    "files",
+    "cli"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "markdown-scruncher": "./src/index.js"
+  }
+}
